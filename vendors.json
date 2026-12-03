@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "currency": "INR",
+  "vendors": [
+    {
+      "id": "vendor-1",
+      "name": "Vendor 1 (Demo)"
+    },
+    {
+      "id": "vendor-2",
+      "name": "Vendor 2 (Demo)"
+    },
+    {
+      "id": "vendor-3",
+      "name": "Vendor 3 (Demo)"
+    }
+  ],
+  "categories": [
+    "Laptop",
+    "Desktop & Workstation",
+    "Monitor",
+    "RAM",
+    "SSD / HDD",
+    "Processor / CPU",
+    "Motherboard",
+    "Graphics Card",
+    "Keyboard & Mouse",
+    "Docking Station",
+    "Laptop Battery",
+    "Laptop Charger / Adapter",
+    "Networking",
+    "Printer & Scanner",
+    "Cables & Accessories",
+    "Installation & Services",
+    "Cabinet / Body",
+    "Other Hardware"
+  ],
+  "products": [
+    {
+      "id": "keyboard-basic",
+      "name": "USB Keyboard",
+      "category": "Keyboard & Mouse",
+      "specs": "Wired USB, standard layout",
+      "prices": {
+        "vendor-1": 450,
+        "vendor-2": 520,
+        "vendor-3": 399
+      }
+    },
+    {
+      "id": "mouse-basic",
+      "name": "USB Optical Mouse",
+      "category": "Keyboard & Mouse",
+      "specs": "Wired USB, 1200 DPI",
+      "prices": {
+        "vendor-1": 250,
+        "vendor-2": 299,
+        "vendor-3": 220
+      }
+    },
+    {
+      "id": "installation-charge",
+      "name": "Desktop Installation Charge",
+      "category": "Installation & Services",
+      "specs": "OS setup, driver installation and basic testing",
+      "prices": {
+        "vendor-1": 500,
+        "vendor-2": 750,
+        "vendor-3": 450
+      }
+    },
+    {
+      "id": "desktop-body",
+      "name": "Desktop Cabinet / Body",
+      "category": "Cabinet / Body",
+      "specs": "Mid-tower cabinet, standard ATX support",
+      "prices": {
+        "vendor-1": 1800,
+        "vendor-2": 1950,
+        "vendor-3": 1750
+      }
+    },
+    {
+      "id": "ram-8gb-ddr4",
+      "name": "8GB DDR4 RAM",
+      "category": "RAM",
+      "specs": "8GB, DDR4, 3200MHz desktop memory",
+      "prices": {
+        "vendor-1": 1450,
+        "vendor-2": 1525,
+        "vendor-3": 1399
+      }
+    },
+    {
+      "id": "ssd-512gb",
+      "name": "512GB SATA SSD",
+      "category": "SSD / HDD",
+      "specs": "2.5-inch SATA III solid-state drive",
+      "prices": {
+        "vendor-1": 2850,
+        "vendor-2": 2990,
+        "vendor-3": 2750
+      }
+    },
+    {
+      "id": "monitor-22",
+      "name": "22-inch LED Monitor",
+      "category": "Monitor",
+      "specs": "Full HD 1920×1080, HDMI input",
+      "prices": {
+        "vendor-1": 6250,
+        "vendor-2": 6490,
+        "vendor-3": 6100
+      }
+    },
+    {
+      "id": "motherboard-h610",
+      "name": "H610 Motherboard",
+      "category": "Motherboard",
+      "specs": "Intel LGA1700, DDR4, mATX",
+      "prices": {
+        "vendor-1": 5650,
+        "vendor-2": 5890,
+        "vendor-3": 5499
+      }
+    }
+  ]
+}
